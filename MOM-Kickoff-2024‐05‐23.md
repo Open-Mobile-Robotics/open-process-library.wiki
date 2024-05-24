@@ -59,3 +59,7 @@ Tasks:
 * [ ] decide on the master system for the PLC (difficult because technical limations and restrictive licensing)
 * [ ] make the user docs for the valve
 * [ ] set up the (ideally automated) conversion to at least one other PLC system, and one other HMI system
+* [ ] set up the automated tests for the PLC block
+* [ ] set up the automated tests for the HMI
+* [ ] ...
+
