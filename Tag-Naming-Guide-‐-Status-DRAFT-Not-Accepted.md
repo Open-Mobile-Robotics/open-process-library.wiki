@@ -2,9 +2,16 @@
 
 This guideline integrates best practices for PLC tag naming standards, including the subfields and fields concept from Google's Digital Buildings Ontology, and feedback, current, error, etc., concepts from the MTP standard. It also incorporates relevant best practices from key process automation standards.
 
+### Key Concepts from MTP and PEA
+
+1. **PEA**: Process Equipment Assemblies group together related pieces of equipment that work as a unit.
+2. **Attributes**: MTP specifies attributes such as feedback, current state, error status, etc.
+3. **Modularity**: MTP emphasizes modularity and reusability of equipment definitions.
+
+
 ### General Structure
 ```
-<Plant/Area>_<System>_<Subsystem>_<Equipment>_<Attribute>_<Qualifier>
+<Plant/Area>_<System>_<Subsystem>_<PEA>_<Equipment>_<Attribute>_<Qualifier>
 ```
 
 ### Components of the Tag Naming Structure
@@ -109,17 +116,7 @@ This guideline integrates best practices for PLC tag naming standards, including
 This harmonized PLC tag naming guideline provides a structured approach to naming tags, integrating best practices from various process automation standards. By following this guide, organizations can achieve a consistent, scalable, and user-friendly tagging system that enhances clarity and usability in process automation environments.
 The Module Type Package (MTP) standard, specifically the concept of Process Equipment Assemblies (PEA), provides additional layers of organization and detail for managing process equipment. Incorporating PEA concepts into the harmonized PLC tag naming guideline can enhance the clarity, modularity, and interoperability of the tagging system.
 
-### Key Concepts from MTP and PEA
 
-1. **PEA**: Process Equipment Assemblies group together related pieces of equipment that work as a unit.
-2. **Attributes**: MTP specifies attributes such as feedback, current state, error status, etc.
-3. **Modularity**: MTP emphasizes modularity and reusability of equipment definitions.
-
-### Harmonized PLC Tag Naming Guideline Incorporating PEA Concepts
-
-### General Structure
-```
-<Plant/Area>_<System>_<Subsystem>_<PEA>_<Equipment>_<Attribute>_<Qualifier>
 ```
 
 ### Components of the Tag Naming Structure
@@ -316,4 +313,47 @@ Example Tag Names
 | `OLYMP_COM_SAT_ANT_SNSR_FB_SIGNAL` | Signal Strength Sensor Feedback |
 | `OLYMP_COM_SAT_ANT_CTRL_FB_STATUS` | Communication Controller Status Feedback |
 
-These tables summarize the PLC tag names for various control systems at different locations in the "Red Mars" series, adhering to the harmonized naming convention incorporating MTP and PEA concepts.
+Certainly! Below is a table of normalized subfields for a field within the tag naming principle, using the harmonized PLC tag naming convention.
+
+### Normalized Subfields for a Field
+
+| Field Component | Subfield | Description |
+| --- | --- | ----------- |
+| **Plant/Area** | - | Identifier for the specific plant or area. Examples: `P1`, `A1` |
+| **System** | - | High-level system category. Examples: `PROC` (Process), `UTIL` (Utility) |
+| **Subsystem** | - | Specific part of the system. Examples: `RX` (Reactor), `BLR` (Boiler) |
+| **PEA (Process Equipment Assembly)** | - | Group of related equipment. Examples: `COOL` (Cooling System), `FEED` (Feed System) |
+| **Equipment** | - | Individual equipment/component. Examples: `VALVE`, `PUMP`, `SNSR` (Sensor) |
+| **Attribute** | `STS` | Status (indicates the current state) |
+|  | `CMD` | Command (used to send control commands) |
+|  | `FB` | Feedback (provides feedback on the current state or value) |
+| **Qualifier** | `CURR` | Current (current value) |
+|  | `SP` | Setpoint (target value) |
+|  | `ERR` | Error (error status) |
+|  | `TEMP` | Temperature (specific to temperature measurements) |
+|  | `PRESS` | Pressure (specific to pressure measurements) |
+|  | `VOLT` | Voltage (specific to voltage measurements) |
+|  | `FLOW` | Flow rate (specific to flow measurements) |
+|  | `PH` | pH level (specific to pH measurements) |
+|  | `MOIST` | Moisture level (specific to moisture measurements) |
+|  | `SIGNAL` | Signal strength (specific to communication systems) |
+|  | `CHARGE` | Charge level (specific to battery or storage systems) |
+|  | `VIBR` | Vibration (specific to vibration measurements) |
+|  | `RADI` | Radiation (specific to solar radiation measurements) |
+|  | `WIND` | Wind speed (specific to wind measurements) |
+
+### Example Tag Composition
+Combining these normalized subfields into a complete tag name, following the harmonized PLC tag naming guideline:
+
+**Example: CO2 Concentration Sensor Feedback in Ares Life Support System (Air Handling Unit, CO2 Scrubber)**
+- **Plant/Area**: `ARES`
+- **System**: `LS` (Life Support)
+- **Subsystem**: `AHU` (Air Handling Unit)
+- **PEA**: `CO2SCR` (CO2 Scrubber)
+- **Equipment**: `SNSR` (Sensor)
+- **Attribute**: `FB` (Feedback)
+- **Qualifier**: `CONC` (Concentration)
+
+**Tag**: `ARES_LS_AHU_CO2SCR_SNSR_FB_CONC`
+
+This table and example illustrate how to structure tags using the harmonized naming convention, ensuring clarity, consistency, and usability in process automation environments.
