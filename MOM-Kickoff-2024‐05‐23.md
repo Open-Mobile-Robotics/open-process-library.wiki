@@ -26,3 +26,15 @@ Each 'object' in the library typically consists of 3 elements:
 - PLC block
 - HMI faceplate (the dynamic icon on the screen)
 - HMI popup (opens when the user clicks on the faceplat, showing more information and allowing to change settings and give commands)
+
+## Why?
+
+* Have an open-licensed and open-sourced library that people and companies can use, extend and build upon freely
+* Have a library that spans multiple systems (for example Siemens TIA, Siemens AX, Rockwell, Codesys, Codesys Go, ...) -> how explained later
+* Have a library that conforms to ISA-101
+* Stop reinventing the wheel (the amount of libraries and library variations in the field must be thousands ...)
+* Save time on the projects
+* Allow to pick systems and platform without having to worry about the basic process library
+* Bring modern software approaches to the automation world. This is an ideal example (collaboration and source control through git, code generation, automated testing, ...)
+* Open Process Automation (OPA) is releasing the first DCN hardware this year (powerful software-independent hardware that replaces PLC and DCS), and there will be a need for these libraries
+* ...
