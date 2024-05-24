@@ -72,3 +72,7 @@ Other options:
 - Higher level language
 - Open source PLC IDE and runtime (for example https://github.com/beremiz/beremiz)
 - ... ? 
+
+## Governance and organization
+
+Not discussed because of time constraints.
