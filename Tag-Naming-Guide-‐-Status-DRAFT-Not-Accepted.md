@@ -116,9 +116,6 @@ This guideline integrates best practices for PLC tag naming standards, including
 This harmonized PLC tag naming guideline provides a structured approach to naming tags, integrating best practices from various process automation standards. By following this guide, organizations can achieve a consistent, scalable, and user-friendly tagging system that enhances clarity and usability in process automation environments.
 The Module Type Package (MTP) standard, specifically the concept of Process Equipment Assemblies (PEA), provides additional layers of organization and detail for managing process equipment. Incorporating PEA concepts into the harmonized PLC tag naming guideline can enhance the clarity, modularity, and interoperability of the tagging system.
 
-
-```
-
 ### Components of the Tag Naming Structure
 
 1. **Plant/Area**: Identifies the specific plant or area within the plant.
