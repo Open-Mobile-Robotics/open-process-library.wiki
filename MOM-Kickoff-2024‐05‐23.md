@@ -44,3 +44,18 @@ Each 'object' in the library typically consists of 3 elements:
 * Get considerable market adoption (yes this is ambitious)
 * Integration with OPA, MTP, UNS, DevOps, ... (might be separate projects building on top of this)
 * ...
+
+## First milestone and task list
+
+First milestone: build everyting around the valve object, including workflows, specs and documentation
+
+Tasks:
+
+* [ ] move the collaboration from the SASE slack to this repo
+* [ ] make specifications for the valve object
+* [ ] make a figma design for the valve faceplate (ongoing)
+* [ ] make a figma design for the valve popup
+* [ ] decide on the master system for the HMI/SCADA (Ignition Perspective proposed, to confirm)
+* [ ] decide on the master system for the PLC (difficult because technical limations and restrictive licensing)
+* [ ] make the user docs for the valve
+* [ ] set up the (ideally automated) conversion to at least one other PLC system, and one other HMI system
