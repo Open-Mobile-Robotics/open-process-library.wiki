@@ -63,3 +63,12 @@ Tasks:
 * [ ] set up the automated tests for the HMI
 * [ ] ...
 
+The biggest issue/headache at this moment is the master system for the PLC. A system like Simatic AX seems to have everything technically needed, but the licensing is very restrictive.
+Other options:
+- Codesys / Codesys Go (not released yet)
+- B&R
+- Beckhoff
+- Siemens TIA
+- Higher level language
+- Open source PLC IDE and runtime (for example https://github.com/beremiz/beremiz)
+- ... ? 
