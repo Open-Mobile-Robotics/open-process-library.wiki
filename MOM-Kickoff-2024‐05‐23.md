@@ -38,3 +38,9 @@ Each 'object' in the library typically consists of 3 elements:
 * Bring modern software approaches to the automation world. This is an ideal example (collaboration and source control through git, code generation, automated testing, ...)
 * Open Process Automation (OPA) is releasing the first DCN hardware this year (powerful software-independent hardware that replaces PLC and DCS), and there will be a need for these libraries
 * ...
+
+## Long-term goals
+
+* Get considerable market adoption (yes this is ambitious)
+* Integration with OPA, MTP, UNS, DevOps, ... (might be separate projects building on top of this)
+* ...
